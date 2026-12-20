@@ -11,15 +11,9 @@ This repository documents the botanical diversity, floral rewards (`N`, `P`, `NP
 
 ---
 
-## Repository Reference Documents & Datasets
-
-### Botanical Reference Documents (PDF)
+## Repository Reference Documents (PDF)
 * 📄 **[Melliferous and Polleniferous Species of Eastern Mau Forest (PDF)](./Melliferous_and_Polleniferous_Species_of_Eastern_Mau_Forest.pdf)** — Continuous inventory of all 86 bee-forage plant species across 36 families categorized by floral reward (`N`, `P`, `NP`) and plant form.
-* 📄 **[Floral Calendar for Melliferous Plant Taxa in Eastern Mau (PDF)](./Floral_Calendar_for_Melliferous_Plant_Taxa_in_Eastern_Mau.pdf)** — Complete 12-month blooming phenology detailing active months in bloom, flowering duration in months, and seasonality codes (`A`–`E`).
-* 📄 **[Floral Calendar for Eastern Mau Forest (PDF)](./Floral_Calendar_for_Eastern_Mau_Forest.pdf)** — Formatted 86-species seasonal blooming schedule across Eastern Mau Forest.
-
-### Structured Dataset (CSV)
-* 📊 **[Monthly Flowering by Plant Habit (CSV)](./monthly_flowering_by_plant_habit_eastern_mau.csv)** — Monthly count of active flowering species aggregated across `Climbers`, `Herbs`, `Shrubs`, and `Trees` (`January–December`).
+* 📄 **[Floral Calendar for Eastern Mau Forest (PDF)](./Floral_Calendar_for_Eastern_Mau_Forest.pdf)** — Complete 12-month blooming phenology detailing active months in bloom, flowering duration in months, and seasonality codes (`A`–`E`) for all 86 species.
 
 ---
 
@@ -32,7 +26,7 @@ This repository documents the botanical diversity, floral rewards (`N`, `P`, `NP
 * **First Regional Forage Records:** *Cissus rotundiflora* (Vitaceae), *Trema orientalis* (Ulmaceae), *Maerua triphylla* (Capparaceae), *Aloe secundiflora* (Asphodelaceae), *Tribulus terrestris* (Zygophyllaceae), and *Polyscias fulva* (Araliaceae).
 * **Plant Habit Breakdown:** **Trees** formed **41.86%** of bee forage, followed by **Herbs** (**25.58%**), **Shrubs** (**23.26%**), and **Climbers** (**9.30%**).
 
-![Bee Plant Forms and Their Percentage Reward of Pollen, Nectar and Both Pollen and Nectar](./Bee_Plant_Forms_and_Their_Percentage_Reward_of_Pollen_Nectar_and_Both_Pollen_and_Nectar.png)
+![Bee Plant Forms and Their Percentage Reward of Pollen, Nectar and Both](./Bee_Plant_Forms_and_Their_Percentage_Reward_of_Pollen_Nectar_and_Both.png)
 
 * **Floral Reward Partitioning:** Trees supplied **66.67%** of dual nectar-and-pollen (`NP`) species, whereas herbs contributed the largest share of nectar-only (`40.00%`) and pollen-only (`36.36%`) forage sources.
 
