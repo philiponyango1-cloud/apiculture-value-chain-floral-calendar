@@ -2,7 +2,7 @@
 
 > **Field inventory of 86 melliferous and polleniferous plant species across 36 families, 6 newly recorded regional bee-forage taxa, and a 12-month blooming and honey harvest calendar for Eastern Mau Forest, Kenya.**
 
-![Number of Plant Species Flowering Across the Months in Eastern Mau Forest](./Number_of_Plant_Species_Flowering_Across_the_Months_in_Eastern_Mau_Forest.png)
+![Number of Plant Taxa in Bloom Across the Year](./Number_of_Plant_Taxa_in_Bloom_Across_the_Year.png)
 
 ---
 
@@ -33,9 +33,6 @@ This repository documents the botanical diversity, floral rewards (`N`, `P`, `NP
 ---
 
 ## Monthly Blooming Dynamics & Harvest Timing
-
-![Number of Plant Taxa in Bloom Across the Year](./Number_of_Plant_Taxa_in_Bloom_Across_the_Year.png)
-
 * **Peak Honey Flow:** Blooming richness peaked in **April** (**51 tree taxa**, **34 shrubs**, **19 herbs**, and **5 climbers**), followed by **May** and **June**, making **late May** the optimal window for harvesting main-flow honey.
 * **Dearth Season Anchors:** Forage dropped to its annual low in **December** (**10 tree taxa**, **5 shrubs**, **2 herbs**, and **0 climbers**), sustained by year-round bloomers (`Season E`: *Acacia brevispica*, *Leucaena leucocephala*, *Malvaviscus arboreus*, and *Eucalyptus resinifera*) and successive *Acacia* flowering mosaics.
 
